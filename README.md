@@ -1,4 +1,4 @@
 Repository Management Lab
 
 ## Notes
-This is a note added from main.
+This is the resolved note for the merge
